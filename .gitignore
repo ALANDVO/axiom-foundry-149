@@ -1,0 +1,29 @@
+# Bytecode
+*.pyc
+__pycache__/
+
+# Environment
+.env
+
+# Cache
+*.egg-info/
+htmlcov/
+.pytest_cache/
+venv/
+.turbo/
+.env.local
+.env.*.local
+**/data/media/
+.venv/
+.venv*/
+node_modules/
+dist/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
