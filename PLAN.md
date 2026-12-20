@@ -10,10 +10,14 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `main.py:/status endpoint`, `tests/test_health.py::test_status_endpoint`
+
+Tests: `tests/test_health.py::test_status_endpoint`
 
 ---
 
