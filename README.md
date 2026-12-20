@@ -1,6 +1,6 @@
-# Auto Ontology - Axiom Foundry 149
+# Auto Ontology - Axiom Foundry 149 — Alan Vo
 
-Current version: `1.0.0`.
+Current version: `1.1.0`.
 
 > Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
 
@@ -20,7 +20,7 @@ python3 main.py
 ```
 
 ## Features (current)
-- FastAPI backend with `/` and `/health` endpoints
+- FastAPI backend with `/`, `/health`, and `/status` endpoints
 - Test suite verified
 
 ## Roadmap

@@ -15,3 +15,12 @@ async def read_root():
 @app.get("/health", tags=["root"])
 async def health_check():
     return {"status": "healthy"}
+
+@app.get("/status", tags=["root"])
+async def status_check():
+    import os
+    return {
+        "status": "ok",
+        "version": "1.0.0",
+        "workdir": os.path.dirname(os.path.abspath(__file__)),
+    }
