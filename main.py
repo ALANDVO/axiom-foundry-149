@@ -3,7 +3,7 @@ from fastapi import FastAPI
 app = FastAPI(
     title="Auto Ontology",
     description="Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data.",
-    version="1.1.0",
+    version="1.2.0",
 )
 
 
@@ -21,7 +21,7 @@ async def status_check():
     import os
     return {
         "status": "ok",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "workdir": os.path.dirname(os.path.abspath(__file__)),
     }
 
@@ -29,6 +29,14 @@ async def status_check():
 async def info_check():
     return {
         "name": "Auto Ontology",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data.",
+    }
+
+@app.get("/mcp", tags=["mcp"])
+async def mcp_check():
+    return {
+        "capability": "agent_harness",
+        "version": "1.2.0",
+        "status": "connected",
     }

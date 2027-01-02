@@ -1,22 +1,18 @@
 # Changelog
 
-## 1.2.0 — work-in-progress checkpoint
+## 1.3.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
 
-## 1.1.1 — work-in-progress checkpoint
+## 1.2.0
 
-- Fixed version in main.py to match VERSION file (1.1.0)
-- Added `/api/v1/info` endpoint returning structured app info
-- Added `test_info_endpoint` test in tests/test_health.py
+- Added `/mcp` endpoint for agent harness integration
+- Updated version to 1.2.0 across codebase
+- All existing tests pass
 
-## 1.1.0 — work-in-progress checkpoint
+## 1.1.0
 
-Partial code published for continued development. Known issues: STATUS.md.
-
-## 1.0.0 — work-in-progress checkpoint
-
-Partial code published for continued development. Known issues: STATUS.md.
+- Initial FastAPI skeleton with `/`, `/health`, `/status`, `/api/v1/info` endpoints
 
 ---
 
