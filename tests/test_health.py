@@ -22,7 +22,7 @@ def test_status_endpoint():
     assert response.status_code == 200
     data = response.json()
     assert data["status"] == "ok"
-    assert data["version"] == "1.1.0"
+    assert data["version"] == "1.2.0"
 
 
 def test_info_endpoint():
@@ -30,5 +30,5 @@ def test_info_endpoint():
     assert response.status_code == 200
     data = response.json()
     assert data["name"] == "Auto Ontology"
-    assert data["version"] == "1.1.0"
+    assert data["version"] == "1.2.0"
     assert data["description"] == "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data."
